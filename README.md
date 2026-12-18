@@ -11,7 +11,7 @@ Find veterinarians (and technicians, managers, receptionists, assistants) on vet
 ## Quick start
 
 ```bash
-git clone <this repo> && cd vet-roster-scraper
+git clone <https://github.com/karlealina-sourcing/DVM-sourcing-agent> && cd vet-roster-scraper
 python3 -m venv .venv && source .venv/bin/activate     # optional
 pip install -r requirements.txt
 
