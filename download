@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+roster.csv
+roster.xlsx
+crawl_state.jsonl
+.env
